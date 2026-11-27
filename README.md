@@ -2,7 +2,7 @@
 <!-- HEADER -->
 <div align="center">
 
-# ⚡ SmartHacker1
+# ⚡ AKUTO
 
 ### Electrical Engineering | Technology | Innovation
 
